@@ -3,121 +3,50 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fan Pages Preview</title>
+<title>Fan Pages</title>
 <style>
-:root{--bg:#16060d;--card:#24101a;--text:#fff1f5;--muted:#d9a0b4;--accent:#ff2e63;--line:#4a1b2e}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;line-height:1.5}
-.banner{background:#4a1030;color:#ffc2d4;text-align:center;padding:6px;font-size:12px}
-.bar{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);font-size:13px;gap:8px;flex-wrap:wrap}
-.brand{font-weight:700;font-size:16px}
-.tabs{display:flex;gap:6px;padding:10px 14px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
-.tabs button{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:16px;padding:5px 12px;cursor:pointer;font-size:13px}
-.tabs button.on{border-color:var(--accent);color:var(--accent)}
-.hero{text-align:center;padding:28px 16px 24px;background:linear-gradient(160deg,#7a0f3a,#16060d)}
-.av{width:96px;height:96px;border-radius:50%;background:linear-gradient(135deg,#ff2e63,#ff7a45);margin:8px auto 12px;display:grid;place-items:center;font-size:40px;font-weight:700}
-.av.s{width:44px;height:44px;font-size:18px;margin:0 auto 6px}
-h1{margin:0;font-size:28px}h2{margin-top:0}
-.sub{color:var(--muted);margin:4px auto 16px;max-width:520px}
-.stats{display:flex;justify-content:center;gap:24px;margin-bottom:16px}
-.stats b{display:block;font-size:20px}
-.btn{background:var(--accent);color:#fff;border:0;border-radius:24px;padding:10px 20px;font-size:15px;display:inline-block}
-.btn.alt{background:transparent;border:1px solid var(--accent);color:var(--accent)}
-.btn.small{padding:6px 14px;font-size:13px}
-main{max-width:760px;margin:0 auto;padding:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:20px;overflow:hidden}
-.ph{height:220px;background:linear-gradient(135deg,#5a1030,#ff7a45 60%,#ff2e63);display:grid;place-items:center;color:#fff8;font-size:13px}
-.pad{padding:14px}
-.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.field{background:#16060d;border:1px solid var(--line);border-radius:8px;padding:9px;color:var(--muted);margin-bottom:8px}
-.muted{color:var(--muted);font-size:13px}
-.tag{font-size:11px;border:1px solid var(--accent);color:var(--accent);border-radius:10px;padding:1px 8px}
-.who{color:var(--accent);font-weight:600}
-.comment{border-top:1px solid var(--line);padding:8px 0;font-size:14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}
-.pcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
-.chat{display:flex;flex-direction:column;gap:8px;padding:4px 0 12px}
-.bub{max-width:80%;padding:8px 12px;border-radius:14px;background:#3a1626;align-self:flex-start}
-.bub.me{background:var(--accent);align-self:flex-end}
-.bub .ph{height:110px;border-radius:8px;margin-bottom:4px}
-.bub small{display:block;opacity:.7;font-size:11px}
-.trow{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line)}
-.sw{background:#16060d;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:5px 8px;font-size:13px}
-.v{display:none}.v.on{display:block}
-.hero,header.hero{position:relative;overflow:hidden}
-.hero::before{content:"♥ ♥ ♥ ♥ ♥";position:absolute;top:6px;left:0;right:0;font-size:22px;letter-spacing:26px;color:#ff2e6340;text-align:center;white-space:nowrap}
-.btn{box-shadow:0 0 18px #ff2e6355}
-.btn.alt{box-shadow:none}
-h1{text-shadow:0 0 22px #ff2e6388}
-.av{box-shadow:0 0 0 3px #ff2e63,0 0 24px #ff2e6388}
-.card,.pcard{box-shadow:0 4px 24px #0006}
-.bub.me{background:linear-gradient(135deg,#ff2e63,#c2185b)}
+:root{--bg:#16060d;--card:#24101a;--text:#fff1f5;--muted:#d9a0b4;--accent:#ff2e63;--line:#4a1b2e}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif}.bar,.tabs{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--line)}.bar{justify-content:space-between}.brand{font-weight:700;font-size:19px}.tabs button,.btn{border:1px solid var(--accent);border-radius:22px;padding:8px 14px;background:transparent;color:var(--text);cursor:pointer;font:inherit}.tabs button.on,.btn.primary{background:var(--accent)}main{max-width:900px;margin:auto;padding:18px}.hero{text-align:center;padding:36px 16px;background:linear-gradient(160deg,#7a0f3a,var(--bg))}.hero h1{margin:0}.muted{color:var(--muted);font-size:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:0 0 16px;overflow:hidden}.pad{padding:16px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.profile-card{padding:16px;text-align:center;cursor:pointer}.avatar{width:58px;height:58px;margin:0 auto 8px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#ff2e63,#ff7a45);font-size:25px;font-weight:bold}.post-media{width:100%;max-height:520px;display:block;object-fit:contain;background:#10050a}.empty{padding:36px 20px;text-align:center;border:1px dashed var(--line);border-radius:14px;color:var(--muted)}.field{display:grid;gap:5px;margin:12px 0}.field input,.field textarea,.field select{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:#16060d;color:var(--text);font:inherit}.field textarea{min-height:80px}.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}.stats{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);margin:10px 0}.notice{padding:10px 14px;background:#4a1030;color:#ffc2d4;font-size:13px}.post-admin{border-top:1px solid var(--line);padding:12px 0}.danger{border-color:#ff7a7a;color:#ff9b9b}.hidden{display:none!important}h2,h3{margin-top:0}button:focus,input:focus,textarea:focus,select:focus{outline:2px solid #ff7a9a;outline-offset:2px}
 </style>
 </head>
 <body>
-<div class="banner">DEMO PREVIEW with sample data. Nothing here is saved or real.</div>
-<div class="bar"><span class="brand">❤ Fan Pages <span class="tag">18+</span></span>
-  <div class="row"><span class="muted">Account:</span><select class="sw" id="acc"><option>Sample Admin</option><option>Sample Creator (creator)</option><option>Sample Fan</option></select><button class="btn alt small">Log out</button></div></div>
-<div class="tabs" id="tabs">
-  <button data-v="home" class="on">Home</button><button data-v="profile">Profile</button><button data-v="creator">Creator panel</button><button data-v="inbox">Inbox</button><button data-v="chat">Chat</button><button data-v="admin">Admin</button>
-</div>
-
-<section class="v on" id="home"><div class="hero"><h1>Fan Pages</h1><p class="sub">Tap a profile to see all its videos and chat.</p></div><main>
-  <div class="row" style="overflow:auto;flex-wrap:nowrap;margin-bottom:18px">
-    <div class="pcard" data-go="profile" style="min-width:130px;padding:12px;cursor:pointer"><div class="av s">S</div><b style="font-size:14px">Sample Creator</b><div class="muted">🟢 Active now</div></div>
-    <div class="pcard" data-go="profile" style="min-width:130px;padding:12px;cursor:pointer"><div class="av s">D</div><b style="font-size:14px">Demo Page</b><div class="muted">Last seen 12 min ago</div></div>
-    <div class="pcard" data-go="profile" style="min-width:130px;padding:12px;cursor:pointer"><div class="av s">T</div><b style="font-size:14px">Test Profile</b><div class="muted">Last seen 3 h ago</div></div></div>
-  <article class="card"><div class="row pad"><div class="av s" style="margin:0">S</div><span><b>Sample Creator</b><br><span class="muted">🟢 Active now</span></span></div>
-    <div class="ph">Video</div><div class="pad"><p style="margin-top:0">Sample caption</p><span class="muted">♥ 2 · 💬 3</span>
-    <div class="row" style="margin-top:8px"><span class="btn alt small" data-go="profile" style="cursor:pointer">View profile</span><span class="btn small" data-go="chat" style="cursor:pointer">💘 Chat</span></div></div></article>
-  <article class="card"><div class="row pad"><div class="av s" style="margin:0">D</div><span><b>Demo Page</b><br><span class="muted">Last seen 12 min ago</span></span></div>
-    <div class="ph">Photo</div><div class="pad"><p style="margin-top:0">Another sample post</p><span class="muted">♥ 1 · 💬 0</span>
-    <div class="row" style="margin-top:8px"><span class="btn alt small" data-go="profile" style="cursor:pointer">View profile</span><span class="btn small" data-go="chat" style="cursor:pointer">💘 Chat</span></div></div></article></main></section>
-
-<section class="v" id="profile"><div class="hero"><div class="av">S</div><h1>Sample Creator</h1><p class="muted" style="margin:0">🟢 Active now</p><p class="sub">Sample bio text goes here.</p>
-  <div class="stats"><div><b>3</b><span class="muted">Followers</span></div><div><b>2</b><span class="muted">Posts</span></div></div>
-  <div class="row" style="justify-content:center"><span class="btn">Signal</span><span class="btn" data-go="chat" style="cursor:pointer">💘 Message</span><span class="btn alt">Follow</span></div></div><main>
-  <article class="card"><div class="ph">Photo or video</div><div class="pad"><p style="margin-top:0">Sample caption</p>
-    <div class="row"><span class="btn alt small">♥ 2</span><span class="btn alt small">↗ Share 1</span></div>
-    <div style="margin-top:10px"><div class="comment"><span class="who">Sample Creator</span> <span class="tag">Sample Creator</span> 📌: Thanks for being here!</div>
-    <div class="comment"><span class="who">Sample Fan</span>: Love this!</div>
-    <div class="row" style="margin-top:8px"><div class="field" style="flex:1;margin:0">Add a comment…</div><span class="btn small">Post</span></div></div></div></article></main></section>
-
-<section class="v" id="creator"><main><div class="card pad"><h3 style="margin-top:0">Your panel</h3>
-  <div class="muted">Profile photo</div><div class="field">Choose image…</div><div class="field">Bio</div><div class="field">Signal link (optional)</div><span class="btn small">Save profile</span>
-  <hr style="border-color:var(--line)"><h4 style="margin:8px 0">New post</h4><div class="field">Caption</div><div class="field">Choose images or videos…</div><span class="btn small">Publish</span></div>
-  <p class="muted">This panel appears at the top of a profile page when its creator is logged in.</p></main></section>
-
-<section class="v" id="inbox"><main><h2>Inbox · Sample Creator</h2><div class="card pad">
-  <div class="trow"><span><b>Sample Fan</b><br><span class="muted">Hi! Love your page</span></span><span class="muted">Dec 6, 5:40 AM</span></div>
-  <div class="trow"><span><b>Another Fan</b><br><span class="muted">📎 media</span></span><span class="muted">Dec 5, 9:12 PM</span></div></div></main></section>
-
-<section class="v" id="chat"><main style="max-width:520px">
-  <div class="card" style="display:flex;flex-direction:column;height:70vh;margin:0 auto">
-    <div class="row pad" style="border-bottom:1px solid var(--line)">
-      <span data-go="home" style="cursor:pointer;font-size:20px">←</span>
-      <div class="av s" style="margin:0">S</div>
-      <span><b>Sample Creator</b><br><span class="muted">🟢 Active now</span></span></div>
-    <div class="chat" style="flex:1;overflow:hidden;justify-content:flex-end;padding:12px">
-      <div class="bub">Hi! Love your page<small>5:40 AM</small></div>
-      <div class="bub me">Thank you! Here's a photo for you<small>5:42 AM</small></div>
-      <div class="bub me"><div class="ph">Image</div><small>5:42 AM</small></div>
-      <div class="bub">So pretty 😍<small>5:43 AM</small></div></div>
-    <div class="row pad" style="border-top:1px solid var(--line);flex-wrap:nowrap">
-      <span style="font-size:20px">📎</span><div class="field" style="flex:1;margin:0">Write a message…</div><span class="btn small">Send</span></div>
-  </div></main></section>
-
-<section class="v" id="admin"><main><h2>Admin panel</h2><div class="card pad"><h3 style="margin-top:0">Create a profile</h3>
-  <div class="field">Profile name</div><div class="field">Link name (e.g. anna)</div><div class="field">Short bio</div><div class="field">Signal link (optional)</div><div class="field">Profile photo</div>
-  <div class="muted">Creator login (the profile owner uses these to log in)</div><div class="field">Creator email</div><div class="field">Creator password</div><span class="btn small">Create profile</span></div>
-  <div class="card pad"><h3 style="margin-top:0">Profiles</h3>
-  <div class="trow"><span><b>Sample Creator</b> <span class="muted">3 followers</span><br><span class="muted">yoursite.com/#/p/sample</span></span><span class="muted">copy link · copy login link · delete</span></div></div></main></section>
-
+<div class="notice">Local prototype: content is stored in this browser only. There is no account authentication or shared server yet.</div>
+<header class="bar"><span class="brand">❤ Fan Pages <span class="muted">18+</span></span><span class="muted">Admin tools are available in this prototype</span></header>
+<nav class="tabs" aria-label="Main navigation"><button class="on" data-page="home">Home</button><button data-page="profile">Profile</button><button data-page="admin">Admin</button></nav>
+<section id="home" class="page"><div class="hero"><h1>Fan Pages</h1><p class="muted">Discover creator profiles and their posts.</p></div><main><div id="home-content"></div></main></section>
+<section id="profile" class="page hidden"><main id="profile-content"></main></section>
+<section id="admin" class="page hidden"><main>
+<h1>Admin panel</h1><p class="muted">Create profiles and upload posts. Nothing is pre-filled; public pages stay empty until you add content.</p>
+<div class="card pad"><h2>Create a profile</h2><form id="profile-form"><div class="form-grid"><label class="field">Profile name<input name="name" required maxlength="80" placeholder="Creator name"></label><label class="field">Profile link name<input name="slug" required maxlength="50" pattern="[A-Za-z0-9-]+" placeholder="creator-name"></label></div><label class="field">Bio<textarea name="bio" maxlength="500" placeholder="A short bio (optional)"></textarea></label><button class="btn primary">Create profile</button></form></div>
+<div class="card pad"><h2>Upload a post</h2><form id="post-form"><label class="field">Profile<select name="profileId" id="post-profile" required></select></label><label class="field">Caption<textarea name="caption" maxlength="1000" placeholder="Caption (optional)"></textarea></label><label class="field">Photo or video<input name="media" type="file" accept="image/*,video/*" required></label><div class="form-grid"><label class="field">Likes to display<input name="likes" type="number" min="0" value="0" required></label><label class="field">Comments to display<input name="comments" type="number" min="0" value="0" required></label><label class="field">Shares to display<input name="shares" type="number" min="0" value="0" required></label></div><h3>Video views</h3><p class="muted">Set an initial count and target. The displayed count increases over the selected number of hours. This is a scheduled display count, not measured viewer analytics.</p><div class="form-grid"><label class="field">Starting views<input name="viewsStart" type="number" min="0" value="0" required></label><label class="field">Target views<input name="viewsTarget" type="number" min="0" value="0" required></label><label class="field">Hours to reach target<input name="durationHours" type="number" min="0.01" max="8760" step="0.01" value="6" required></label></div><button class="btn primary">Upload post</button></form></div>
+<div class="card pad"><h2>Manage existing posts</h2><div id="manage-posts"></div></div><div class="card pad"><h2>Profiles</h2><div id="manage-profiles"></div></div>
+</main></section>
 <script>
-function show(v){document.querySelectorAll("#tabs button,.v").forEach(x=>x.classList.remove("on"));
-  document.querySelector('#tabs button[data-v="'+v+'"]').classList.add("on");document.getElementById(v).classList.add("on");window.scrollTo(0,0);}
-document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>show(b.dataset.v));
-document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g)show(g.dataset.go);});
+const DB_KEY='fanpages-data-v1', ASSET_DB='fanpages-assets-v1';
+let data=loadData(), activeProfileId=null, objectUrls=new Map();
+function loadData(){try{const d=JSON.parse(localStorage.getItem(DB_KEY));if(d&&Array.isArray(d.profiles)&&Array.isArray(d.posts))return d}catch(e){}return {profiles:[],posts:[]}}
+function persist(){localStorage.setItem(DB_KEY,JSON.stringify(data))}
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function id(){return crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+Math.random().toString(36).slice(2)}
+function openAssets(){return new Promise((resolve,reject)=>{const r=indexedDB.open(ASSET_DB,1);r.onupgradeneeded=()=>r.result.createObjectStore('media');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}
+async function saveAsset(key,blob){const db=await openAssets();return new Promise((resolve,reject)=>{const tx=db.transaction('media','readwrite');tx.objectStore('media').put(blob,key);tx.oncomplete=()=>resolve();tx.onerror=()=>reject(tx.error)})}
+async function getAsset(key){const db=await openAssets();return new Promise((resolve,reject)=>{const r=db.transaction('media').objectStore('media').get(key);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}
+async function deleteAsset(key){try{const db=await openAssets();db.transaction('media','readwrite').objectStore('media').delete(key)}catch(e){}}
+function currentViews(p,now=Date.now()){const start=Number(p.viewsStart)||0,target=Number(p.viewsTarget)||0,duration=Number(p.durationMs)||0,elapsed=Math.max(0,now-(Number(p.viewsStartedAt)||now));if(!duration||elapsed>=duration)return target;const progress=elapsed/duration;return Math.floor(start+(target-start)*progress)}
+function count(n){return Number(n||0).toLocaleString()}
+function showPage(name){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('hidden',x.id!==name));document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x.dataset.page===name));if(name==='home')renderHome();if(name==='admin')renderAdmin();if(name==='profile')renderProfile();window.scrollTo(0,0)}
+function postMarkup(p){const profile=data.profiles.find(x=>x.id===p.profileId);if(!profile)return '';const kind=p.mediaType.startsWith('video/')?'video':'image';return `<article class="card"><div class="pad"><b>${esc(profile.name)}</b></div><div class="media-slot" data-media="${esc(p.mediaId)}" data-kind="${kind}"></div><div class="pad">${p.caption?`<p>${esc(p.caption)}</p>`:''}<div class="stats"><span>♥ ${count(p.likes)}</span><span>💬 ${count(p.comments)}</span><span>↗ ${count(p.shares)}</span><span>▶ ${count(currentViews(p))} views</span></div></div></article>`}
+async function hydrateMedia(){for(const el of document.querySelectorAll('.media-slot[data-media]')){try{const key=el.dataset.media;let url=objectUrls.get(key);if(!url){const blob=await getAsset(key);if(!blob)continue;url=URL.createObjectURL(blob);objectUrls.set(key,url)}const media=document.createElement(el.dataset.kind==='video'?'video':'img');media.className='post-media';media.setAttribute('controls','');media.setAttribute('playsinline','');if(media.tagName==='IMG')media.alt='Creator post';media.src=url;el.replaceWith(media)}catch(e){el.textContent='Unable to load this upload in this browser.'}}}
+function renderHome(){const root=document.getElementById('home-content');if(!data.profiles.length){root.innerHTML='<div class="empty"><h2>No profiles yet</h2><p>Profiles and posts will appear here after an admin creates them.</p></div>';return}root.innerHTML=`<div class="grid">${data.profiles.map(p=>`<div class="card profile-card" data-open-profile="${esc(p.id)}"><div class="avatar">${esc((p.name||'?').slice(0,1).toUpperCase())}</div><b>${esc(p.name)}</b><div class="muted">${data.posts.filter(x=>x.profileId===p.id).length} posts</div></div>`).join('')}</div><h2>Latest posts</h2>${data.posts.length?data.posts.slice().reverse().map(postMarkup).join(''):'<div class="empty">No posts yet. An admin can upload the first one.</div>'}`;hydrateMedia()}
+function renderProfile(){const root=document.getElementById('profile-content'),p=data.profiles.find(x=>x.id===activeProfileId)||data.profiles[0];if(!p){root.innerHTML='<div class="empty"><h2>No profile selected</h2><p>Create a profile in Admin to get started.</p></div>';return}activeProfileId=p.id;const posts=data.posts.filter(x=>x.profileId===p.id).slice().reverse();root.innerHTML=`<button class="btn" data-page="home">← Home</button><div class="hero" style="margin:16px -18px"><div class="avatar">${esc(p.name.slice(0,1).toUpperCase())}</div><h1>${esc(p.name)}</h1><p class="muted">${esc(p.bio||'')}</p><span class="muted">${posts.length} posts</span></div>${posts.length?posts.map(postMarkup).join(''):'<div class="empty">This profile has no posts yet.</div>'}`;hydrateMedia()}
+function renderAdmin(){const select=document.getElementById('post-profile');select.innerHTML=data.profiles.length?data.profiles.map(p=>`<option value="${esc(p.id)}">${esc(p.name)}</option>`).join(''):'<option value="">Create a profile first</option>';select.disabled=!data.profiles.length;document.querySelector('#post-form button').disabled=!data.profiles.length;
+const posts=document.getElementById('manage-posts');posts.innerHTML=data.posts.length?data.posts.slice().reverse().map(p=>{const profile=data.profiles.find(x=>x.id===p.profileId);return `<form class="post-admin metrics-form" data-id="${esc(p.id)}"><b>${esc(profile?.name||'Deleted profile')}: ${esc(p.caption||'Untitled post')}</b><div class="form-grid"><label class="field">Likes<input name="likes" type="number" min="0" value="${Number(p.likes)||0}"></label><label class="field">Comments<input name="comments" type="number" min="0" value="${Number(p.comments)||0}"></label><label class="field">Shares<input name="shares" type="number" min="0" value="${Number(p.shares)||0}"></label><label class="field">Current views<input value="${currentViews(p)}" disabled></label><label class="field">New target views<input name="viewsTarget" type="number" min="0" value="${Number(p.viewsTarget)||0}"></label><label class="field">Hours to reach target<input name="durationHours" type="number" min="0.01" max="8760" step="0.01" value="${Math.max(.01,(Number(p.durationMs)||3600000)/3600000)}"></label></div><button class="btn primary">Save counts</button> <button type="button" class="btn danger" data-delete-post="${esc(p.id)}">Delete post</button></form>`}).join(''):'<div class="empty">No posts to manage yet.</div>';
+const profiles=document.getElementById('manage-profiles');profiles.innerHTML=data.profiles.length?data.profiles.map(p=>`<div class="post-admin"><b>${esc(p.name)}</b> <span class="muted">/${esc(p.slug)}</span> <button class="btn danger" data-delete-profile="${esc(p.id)}">Delete profile</button></div>`).join(''):'<div class="empty">No profiles have been created.</div>'}
+document.querySelector('.tabs').addEventListener('click',e=>{const b=e.target.closest('[data-page]');if(b)showPage(b.dataset.page)});
+document.addEventListener('click',e=>{const profile=e.target.closest('[data-open-profile]');if(profile){activeProfileId=profile.dataset.openProfile;showPage('profile');return}const delPost=e.target.closest('[data-delete-post]');if(delPost){const p=data.posts.find(x=>x.id===delPost.dataset.deletePost);if(p)deleteAsset(p.mediaId);data.posts=data.posts.filter(x=>x.id!==delPost.dataset.deletePost);persist();renderAdmin();return}const delProfile=e.target.closest('[data-delete-profile]');if(delProfile){const pid=delProfile.dataset.deleteProfile;data.posts.filter(p=>p.profileId===pid).forEach(p=>deleteAsset(p.mediaId));data.posts=data.posts.filter(p=>p.profileId!==pid);data.profiles=data.profiles.filter(p=>p.id!==pid);persist();renderAdmin();return}const nav=e.target.closest('[data-page]');if(nav)showPage(nav.dataset.page)});
+document.getElementById('profile-form').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.currentTarget),slug=String(f.get('slug')).trim().toLowerCase();if(data.profiles.some(p=>p.slug===slug)){alert('That profile link name is already in use.');return}const p={id:id(),name:String(f.get('name')).trim(),slug,bio:String(f.get('bio')).trim(),createdAt:Date.now()};data.profiles.push(p);persist();e.currentTarget.reset();renderAdmin()});
+document.getElementById('post-form').addEventListener('submit',async e=>{e.preventDefault();const form=e.currentTarget,f=new FormData(form),file=f.get('media');if(!file||!file.size)return alert('Choose a photo or video to upload.');const profileId=String(f.get('profileId'));if(!data.profiles.some(p=>p.id===profileId))return alert('Create a profile first.');const mediaId=id();try{await saveAsset(mediaId,file);const start=Math.max(0,Number(f.get('viewsStart'))||0),target=Math.max(0,Number(f.get('viewsTarget'))||0);data.posts.push({id:id(),profileId,caption:String(f.get('caption')).trim(),mediaId,mediaType:file.type||'application/octet-stream',likes:Number(f.get('likes'))||0,comments:Number(f.get('comments'))||0,shares:Number(f.get('shares'))||0,viewsStart:start,viewsTarget:target,durationMs:Number(f.get('durationHours'))*3600000,viewsStartedAt:Date.now(),createdAt:Date.now()});persist();form.reset();form.elements.likes.value=0;form.elements.comments.value=0;form.elements.shares.value=0;form.elements.viewsStart.value=0;form.elements.viewsTarget.value=0;form.elements.durationHours.value=6;renderAdmin();alert('Post uploaded.')}catch(err){console.error(err);alert('Upload failed. Browser storage may be full or unavailable.')}});
+document.getElementById('manage-posts').addEventListener('submit',e=>{const form=e.target.closest('.metrics-form');if(!form)return;e.preventDefault();const p=data.posts.find(x=>x.id===form.dataset.id);if(!p)return;const f=new FormData(form);p.likes=Math.max(0,Number(f.get('likes'))||0);p.comments=Math.max(0,Number(f.get('comments'))||0);p.shares=Math.max(0,Number(f.get('shares'))||0);p.viewsStart=currentViews(p);p.viewsTarget=Math.max(0,Number(f.get('viewsTarget'))||0);p.durationMs=Math.max(.01,Number(f.get('durationHours'))||.01)*3600000;p.viewsStartedAt=Date.now();persist();renderAdmin()});
+renderHome();setInterval(()=>{if(!document.getElementById('home').classList.contains('hidden'))renderHome();else if(!document.getElementById('profile').classList.contains('hidden'))renderProfile()},30000);
 </script>
 </body>
 </html>
